@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T07:15:07.058Z",
-  "count": 36,
+  "generatedAt": "2026-12-01T01:31:05.095Z",
+  "count": 37,
   "sources": [
     {
       "key": "arxiv",
@@ -13,8 +13,8 @@
       "key": "un",
       "name": "UN News (Peace & Security)",
       "category": "UN / Treaty Bodies",
-      "count": 1,
-      "status": "live"
+      "count": 0,
+      "status": "filtered"
     },
     {
       "key": "icrc",
@@ -34,8 +34,8 @@
       "key": "justsec",
       "name": "Just Security",
       "category": "National Security & Law",
-      "count": 0,
-      "status": "filtered"
+      "count": 2,
+      "status": "live"
     },
     {
       "key": "nature",
@@ -67,6 +67,66 @@
     }
   ],
   "items": [
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "date": "2026-11-30",
+      "ts": 1796062747,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowe..."
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "date": "2026-11-30",
+      "ts": 1796056830,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is r..."
+    },
+    {
+      "title": "Eight Ways the President Can Secure U.S. AI Companies",
+      "url": "https://www.justsecurity.org/164336/secure-us-ai-companies-eight-ways/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=secure-us-ai-companies-eight-ways",
+      "date": "2026-11-30",
+      "ts": 1796048961,
+      "source": "Just Security",
+      "key": "justsec",
+      "category": "National Security & Law",
+      "summary": "Washington must treat the security of U.S. frontier AI labs as a national security responsibility, not a private business decision. The post Eight Ways the President Can Secure U.S. AI Companies appeared first ..."
+    },
+    {
+      "title": "The Answer to America’s Data Center Problem Lies in Global Partnerships",
+      "url": "https://www.justsecurity.org/165127/america-data-center-ai-global-partnerships/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=america-data-center-ai-global-partnerships",
+      "date": "2026-11-30",
+      "ts": 1796047458,
+      "source": "Just Security",
+      "key": "justsec",
+      "category": "National Security & Law",
+      "summary": "American tech companies and elected officials must rebuild domestic trust in AI to maintain the country's competitive edge over China. The post The Answer to America’s Data Center Problem Lies in Global Partner..."
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "date": "2026-11-30",
+      "ts": 1796043600,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robo..."
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "date": "2026-11-30",
+      "ts": 1796032800,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Pr..."
+    },
     {
       "title": "Generating proteins with complex functions",
       "url": "https://www.nature.com/articles/s42256-026-01330-9",
@@ -148,16 +208,6 @@
       "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. ..."
     },
     {
-      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-      "date": "2026-11-24",
-      "ts": 1795521600,
-      "source": "UN News (Peace & Security)",
-      "key": "un",
-      "category": "UN / Treaty Bodies",
-      "summary": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and..."
-    },
-    {
       "title": "Algorithmic Friction and the Illusion of Positive Control",
       "url": "https://lieber.westpoint.edu/algorithmic-friction-illusion-positive-control/",
       "date": "2026-11-23",
@@ -178,16 +228,6 @@
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI c..."
     },
     {
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "date": "2026-11-20",
-      "ts": 1795198515,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that ..."
-    },
-    {
       "title": "Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming",
       "url": "https://arxiv.org/abs/2611.25202v1",
       "date": "2026-11-18",
@@ -196,36 +236,6 @@
       "key": "arxiv",
       "category": "Academic / Preprints",
       "summary": "Crisis and disaster governance increasingly relies on technologies that sense, classify and act faster than humans can. Drone swarms coordinated with human operators, known as human-swarm teaming, provide a pro..."
-    },
-    {
-      "title": "The AI Hype Index: AI is everywhere",
-      "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "date": "2026-11-18",
-      "ts": 1795012964,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two..."
-    },
-    {
-      "title": "This smell startup says its AI nose is as good as a human’s",
-      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "date": "2026-11-18",
-      "ts": 1794997230,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-ref..."
-    },
-    {
-      "title": "Research Reports",
-      "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-      "date": "2026-11-17",
-      "ts": 1794926386,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "To access a report, click on the corresponding image below."
     },
     {
       "title": "UN CCW 7th Review Conference Opens in Geneva (Nov 16–20, 2026) — 128 Parties Debate Two-Tier LAWS Mandate",
