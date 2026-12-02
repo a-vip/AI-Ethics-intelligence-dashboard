@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-01T01:31:05.095Z",
-  "count": 37,
+  "generatedAt": "2026-12-02T01:44:43.914Z",
+  "count": 29,
   "sources": [
     {
       "key": "arxiv",
       "name": "arXiv (LAWS & AI Safety)",
       "category": "Academic / Preprints",
-      "count": 6,
-      "status": "live"
+      "count": 0,
+      "status": "degraded",
+      "error": "HTTP 403"
     },
     {
       "key": "un",
@@ -34,8 +35,8 @@
       "key": "justsec",
       "name": "Just Security",
       "category": "National Security & Law",
-      "count": 2,
-      "status": "live"
+      "count": 0,
+      "status": "filtered"
     },
     {
       "key": "nature",
@@ -68,6 +69,66 @@
   ],
   "items": [
     {
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "date": "2026-12-01",
+      "ts": 1796137200,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadshee..."
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "date": "2026-12-01",
+      "ts": 1796130000,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes ..."
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "date": "2026-12-01",
+      "ts": 1796126400,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the..."
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "date": "2026-12-01",
+      "ts": 1796120716,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes a..."
+    },
+    {
+      "title": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
+      "url": "https://aviperera.com/us-midterms-2026-results-what-it-means/",
+      "date": "2026-12-01",
+      "ts": 1796116805,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "Democrats won the House and Senate in the 2026 US midterms. Results, charts, redistricting, election law, war powers and AI policy explained."
+    },
+    {
+      "title": "Multi-large language model systems exhibit robust semantic collapse",
+      "url": "https://www.nature.com/articles/s42256-026-01345-2",
+      "date": "2026-12-01",
+      "ts": 1796083200,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "date": "2026-11-30",
@@ -75,7 +136,7 @@
       "source": "MIT Technology Review (AI)",
       "key": "mit",
       "category": "Frontier Tech & Policy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowe..."
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy..."
     },
     {
       "title": "Here’s what you need to know about AI’s potential threat to encryption",
@@ -86,46 +147,6 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is r..."
-    },
-    {
-      "title": "Eight Ways the President Can Secure U.S. AI Companies",
-      "url": "https://www.justsecurity.org/164336/secure-us-ai-companies-eight-ways/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=secure-us-ai-companies-eight-ways",
-      "date": "2026-11-30",
-      "ts": 1796048961,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "Washington must treat the security of U.S. frontier AI labs as a national security responsibility, not a private business decision. The post Eight Ways the President Can Secure U.S. AI Companies appeared first ..."
-    },
-    {
-      "title": "The Answer to America’s Data Center Problem Lies in Global Partnerships",
-      "url": "https://www.justsecurity.org/165127/america-data-center-ai-global-partnerships/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=america-data-center-ai-global-partnerships",
-      "date": "2026-11-30",
-      "ts": 1796047458,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "American tech companies and elected officials must rebuild domestic trust in AI to maintain the country's competitive edge over China. The post The Answer to America’s Data Center Problem Lies in Global Partner..."
-    },
-    {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "date": "2026-11-30",
-      "ts": 1796043600,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robo..."
-    },
-    {
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "date": "2026-11-30",
-      "ts": 1796032800,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Pr..."
     },
     {
       "title": "Generating proteins with complex functions",
@@ -178,36 +199,6 @@
       "summary": ""
     },
     {
-      "title": "A measurement noise scaling law for cellular representation learning",
-      "url": "https://www.nature.com/articles/s42256-026-01332-7",
-      "date": "2026-11-26",
-      "ts": 1795651200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Unstable Action Boundaries in Lethal Drone Agents",
-      "url": "https://arxiv.org/abs/2611.34121v1",
-      "date": "2026-11-25",
-      "ts": 1795602218,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military se..."
-    },
-    {
-      "title": "AI is straining America’s open records systems",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "date": "2026-11-25",
-      "ts": 1795600800,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. ..."
-    },
-    {
       "title": "Algorithmic Friction and the Illusion of Positive Control",
       "url": "https://lieber.westpoint.edu/algorithmic-friction-illusion-positive-control/",
       "date": "2026-11-23",
@@ -216,26 +207,6 @@
       "key": "lieber",
       "category": "Military & IHL Scholarship",
       "summary": "The post Algorithmic Friction and the Illusion of Positive Control appeared first on Lieber Institute West Point ."
-    },
-    {
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "date": "2026-11-23",
-      "ts": 1795455368,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI c..."
-    },
-    {
-      "title": "Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming",
-      "url": "https://arxiv.org/abs/2611.25202v1",
-      "date": "2026-11-18",
-      "ts": 1795037132,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Crisis and disaster governance increasingly relies on technologies that sense, classify and act faster than humans can. Drone swarms coordinated with human operators, known as human-swarm teaming, provide a pro..."
     },
     {
       "title": "UN CCW 7th Review Conference Opens in Geneva (Nov 16–20, 2026) — 128 Parties Debate Two-Tier LAWS Mandate",
@@ -260,16 +231,6 @@
       "summary": "Hydrogen trims agentic shortcut risk by 81% vs 3.8 Flash under CA TFAIA & EU AI Act Art. 51–55 Systemic Risk transparency."
     },
     {
-      "title": "Double Blind Evals: Resolving the Dual Confidentiality Dilemma in AI Safety Auditing",
-      "url": "https://arxiv.org/abs/2611.12604v1",
-      "date": "2026-11-09",
-      "ts": 1794239287,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "AI safety evaluations often involve sensitive prompts and proprietary models. Evaluators want to keep their evaluation prompts secret from model owners to prevent purposeful or incidental data leakage, ensuring..."
-    },
-    {
       "title": "Anthropic Launches Claude Fable 5.2 & Restricted Mythos 5.2; OpenAI Deploys GPT-6 Cyber Under Daybreak Red",
       "url": "https://aviperera.com/ai-policy-tracker/",
       "date": "2026-11-09",
@@ -279,26 +240,6 @@
       "category": "Frontier Cyber Risk",
       "sev": "CRITICAL",
       "summary": "First frontier generation autonomously chaining zero-day exploits; general weights withheld and restricted to vetted cyber defenders."
-    },
-    {
-      "title": "Defining Autonomous Weapon Systems: A schematic framework for refined purpose-driven definitions",
-      "url": "https://arxiv.org/abs/2611.02916v1",
-      "date": "2026-11-02",
-      "ts": 1793616516,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "The literature on autonomous weapon systems (AWS) includes many proposed definitions for these (types of) systems, with core disagreements between scholars, governments, and international regulatory bodies. In ..."
-    },
-    {
-      "title": "The generative paradox: the Anti-Prompt paradigm for human capability",
-      "url": "https://arxiv.org/abs/2610.40151v1",
-      "date": "2026-10-29",
-      "ts": 1793284505,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Generative AI in education is usually judged by the output of human-AI teams. That focus overlooks a second outcome: what people can still understand, challenge, repair, and adapt when assistance changes or dis..."
     },
     {
       "title": "Contemporary accomplices? Considering the potential liability of AI targeting system providers under the Rome Statute",
@@ -351,16 +292,6 @@
       "summary": "Two critical flaws in the engine behind roughly three-quarters of identifiable websites forced governments, hospitals and some financial services offline. I set out what happened, what is and is not known about..."
     },
     {
-      "title": "Autonomous Cyber Weapons as AI-Enabled Digital Harms: A Platform Accountability Framework",
-      "url": "https://arxiv.org/abs/2610.32238v1",
-      "date": "2026-10-23",
-      "ts": 1792738041,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Governments govern AI-generated online harms from commercial platforms (EU DSA, AI Act, UK Online Safety Act), yet the most severe class remains ungoverned: autonomous cyber weapons (ACWs) deployed by nation-st..."
-    },
-    {
       "title": "V-BAT (MQ-35)",
       "url": "https://aviperera.com/v-bat-mq-35/",
       "date": "2026-10-20",
@@ -369,16 +300,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "Forensic analysis of Shield AI's V-BAT (MQ-35): Hivemind autonomy, ViDAR sensor, targeting role, export, privacy law and international implications."
-    },
-    {
-      "title": "Norinco Fuxi and NUDT Combat Humanoids",
-      "url": "https://aviperera.com/norinco-fuxi-and-nudt-combat-humanoids/",
-      "date": "2026-10-19",
-      "ts": 1792389341,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "A forensic analysis of Norinco’s Fuxi teleoperated humanoid and the PLA’s NUDT combat humanoid research: specifications, urban assault concepts, IHL, sanctions and CCW talks."
     },
     {
       "title": "AI will not set its own limits in warfare. States must.",
