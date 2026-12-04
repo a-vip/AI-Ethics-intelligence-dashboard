@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-03T06:41:36.934Z",
-  "count": 38,
+  "generatedAt": "2026-12-04T07:39:09.411Z",
+  "count": 32,
   "sources": [
     {
       "key": "arxiv",
       "name": "arXiv (LAWS & AI Safety)",
       "category": "Academic / Preprints",
-      "count": 6,
-      "status": "live"
+      "count": 0,
+      "status": "degraded",
+      "error": "This operation was aborted"
     },
     {
       "key": "un",
@@ -68,6 +69,56 @@
   ],
   "items": [
     {
+      "title": "Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms",
+      "url": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/",
+      "date": "2026-12-04",
+      "ts": 1796364349,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "The UK's Be Ready campaign asks households to hold three days of supplies. The Defence Secretary says Britain has 1,000 days to be ready to fight and win. Avi Perera examines the gap between the two messages."
+    },
+    {
+      "title": "AI Needs an Accountability Architecture",
+      "url": "https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-needs-accountability-architecture",
+      "date": "2026-12-03",
+      "ts": 1796306729,
+      "source": "Just Security",
+      "key": "justsec",
+      "category": "National Security & Law",
+      "summary": "AI is outpacing the institutions meant to govern it. Seven steps to build an accountability architecture for frontier AI, from national authorities to audits. The post AI Needs an Accountability Architecture ap..."
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "date": "2026-12-03",
+      "ts": 1796306400,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thou..."
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "date": "2026-12-03",
+      "ts": 1796306400,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service i..."
+    },
+    {
+      "title": "Filling the Accountability Gap in AI Governance Series",
+      "url": "https://www.justsecurity.org/157827/accountable-artificial-intelligence-series/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=accountable-artificial-intelligence-series",
+      "date": "2026-12-03",
+      "ts": 1796299201,
+      "source": "Just Security",
+      "key": "justsec",
+      "category": "National Security & Law",
+      "summary": "As the risks of artificial intelligence continue to mount, the expert analysis in this series engages the fundamental question of what ought to happen when AI risks manifest into real harm. The post Filling the..."
+    },
+    {
       "title": "Shahed Drone (Shahed 136 / Geran 2)",
       "url": "https://aviperera.com/shahed-136-geran-2/",
       "date": "2026-12-03",
@@ -78,6 +129,26 @@
       "summary": "A forensic report on the Shahed 136 and Geran 2: specifications, autonomy, international law, war crimes exposure and what it means for AI governance."
     },
     {
+      "title": "AI in materials science: universal charge densities for electronic structure calculations",
+      "url": "https://www.nature.com/articles/s42256-026-01365-y",
+      "date": "2026-12-03",
+      "ts": 1796256000,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "A new scaling law for biological foundation models",
+      "url": "https://www.nature.com/articles/s42256-026-01351-4",
+      "date": "2026-12-03",
+      "ts": 1796256000,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
       "title": "Voters Want Congress to Act on AI. Here’s the Mistake to Avoid.",
       "url": "https://www.justsecurity.org/165777/congress-ai-mistake-to-avoid/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=congress-ai-mistake-to-avoid",
       "date": "2026-12-02",
@@ -86,26 +157,6 @@
       "key": "justsec",
       "category": "National Security & Law",
       "summary": "U.S. Congress — not just states — must pursue decisive action now to control a technology central to national security and foreign relations. The post Voters Want Congress to Act on AI. Here’s the Mistake to Av..."
-    },
-    {
-      "title": "When AI Agents Act, Who Answers?",
-      "url": "https://www.justsecurity.org/166075/when-ai-agents-act-who-answers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=when-ai-agents-act-who-answers",
-      "date": "2026-12-02",
-      "ts": 1796220255,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "There remain essential legal liability gaps in the agentic AI risk landscape, especially for AI model developers. The post When AI Agents Act, Who Answers? appeared first on Just Security ."
-    },
-    {
-      "title": "Filling the Accountability Gap in AI Governance Series",
-      "url": "https://www.justsecurity.org/157827/accountable-artificial-intelligence-series/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=accountable-artificial-intelligence-series",
-      "date": "2026-12-02",
-      "ts": 1796212801,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "As the risks of artificial intelligence continue to mount, the expert analysis in this series engages the fundamental question of what ought to happen when AI risks manifest into real harm. The post Filling the..."
     },
     {
       "title": "CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One",
@@ -178,16 +229,6 @@
       "summary": "Democrats won the House and Senate in the 2026 US midterms. Results, charts, redistricting, election law, war powers and AI policy explained."
     },
     {
-      "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
-      "url": "https://arxiv.org/abs/2612.00874v1",
-      "date": "2026-12-01",
-      "ts": 1796097407,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Generative AI is moving from assisting individuals to exercising delegated decision authority within organizations. This transition creates an opportunity to turn distributed knowledge into coordinated action a..."
-    },
-    {
       "title": "Multi-large language model systems exhibit robust semantic collapse",
       "url": "https://www.nature.com/articles/s42256-026-01345-2",
       "date": "2026-12-01",
@@ -196,26 +237,6 @@
       "key": "nature",
       "category": "Peer-Reviewed Science",
       "summary": ""
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "date": "2026-11-30",
-      "ts": 1796062747,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy..."
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "date": "2026-11-30",
-      "ts": 1796056830,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is r..."
     },
     {
       "title": "Generating proteins with complex functions",
@@ -238,36 +259,6 @@
       "summary": ""
     },
     {
-      "title": "A long-context generative foundation model for versatile RNA design",
-      "url": "https://www.nature.com/articles/s42256-026-01321-w",
-      "date": "2026-11-27",
-      "ts": 1795737600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
-      "url": "https://www.nature.com/articles/s42256-026-01329-2",
-      "date": "2026-11-27",
-      "ts": 1795737600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Unstable Action Boundaries in Lethal Drone Agents",
-      "url": "https://arxiv.org/abs/2611.34121v1",
-      "date": "2026-11-25",
-      "ts": 1795602218,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military se..."
-    },
-    {
       "title": "Algorithmic Friction and the Illusion of Positive Control",
       "url": "https://lieber.westpoint.edu/algorithmic-friction-illusion-positive-control/",
       "date": "2026-11-23",
@@ -276,16 +267,6 @@
       "key": "lieber",
       "category": "Military & IHL Scholarship",
       "summary": "The post Algorithmic Friction and the Illusion of Positive Control appeared first on Lieber Institute West Point ."
-    },
-    {
-      "title": "Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming",
-      "url": "https://arxiv.org/abs/2611.25202v1",
-      "date": "2026-11-18",
-      "ts": 1795037132,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Crisis and disaster governance increasingly relies on technologies that sense, classify and act faster than humans can. Drone swarms coordinated with human operators, known as human-swarm teaming, provide a pro..."
     },
     {
       "title": "UN CCW 7th Review Conference Opens in Geneva (Nov 16–20, 2026) — 128 Parties Debate Two-Tier LAWS Mandate",
@@ -310,16 +291,6 @@
       "summary": "Hydrogen trims agentic shortcut risk by 81% vs 3.8 Flash under CA TFAIA & EU AI Act Art. 51–55 Systemic Risk transparency."
     },
     {
-      "title": "Double Blind Evals: Resolving the Dual Confidentiality Dilemma in AI Safety Auditing",
-      "url": "https://arxiv.org/abs/2611.12604v1",
-      "date": "2026-11-09",
-      "ts": 1794239287,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "AI safety evaluations often involve sensitive prompts and proprietary models. Evaluators want to keep their evaluation prompts secret from model owners to prevent purposeful or incidental data leakage, ensuring..."
-    },
-    {
       "title": "Anthropic Launches Claude Fable 5.2 & Restricted Mythos 5.2; OpenAI Deploys GPT-6 Cyber Under Daybreak Red",
       "url": "https://aviperera.com/ai-policy-tracker/",
       "date": "2026-11-09",
@@ -329,26 +300,6 @@
       "category": "Frontier Cyber Risk",
       "sev": "CRITICAL",
       "summary": "First frontier generation autonomously chaining zero-day exploits; general weights withheld and restricted to vetted cyber defenders."
-    },
-    {
-      "title": "Defining Autonomous Weapon Systems: A schematic framework for refined purpose-driven definitions",
-      "url": "https://arxiv.org/abs/2611.02916v1",
-      "date": "2026-11-02",
-      "ts": 1793616516,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "The literature on autonomous weapon systems (AWS) includes many proposed definitions for these (types of) systems, with core disagreements between scholars, governments, and international regulatory bodies. In ..."
-    },
-    {
-      "title": "The generative paradox: the Anti-Prompt paradigm for human capability",
-      "url": "https://arxiv.org/abs/2610.40151v1",
-      "date": "2026-10-29",
-      "ts": 1793284505,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Generative AI in education is usually judged by the output of human-AI teams. That focus overlooks a second outcome: what people can still understand, challenge, repair, and adapt when assistance changes or dis..."
     },
     {
       "title": "Contemporary accomplices? Considering the potential liability of AI targeting system providers under the Rome Statute",
@@ -379,16 +330,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "A forensic analysis of Unitree’s H1 and H2 humanoid robots: specifications, PLA militarisation, UniPwn security flaws, FCC and Pentagon action, IHL and CCW talks."
-    },
-    {
-      "title": "Has Trump Become a Dictator? What the Evidence Shows, and What It Means for the World",
-      "url": "https://aviperera.com/is-trump-a-dictator-evidence-law-international-order/",
-      "date": "2026-10-26",
-      "ts": 1793017276,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "I test the dictator claims against law, history and 2026 evidence: the Xi visit, the UN speech, the Iran war, loneliness and propaganda."
     },
     {
       "title": "AI will not set its own limits in warfare. States must.",
