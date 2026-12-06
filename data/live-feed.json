@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:42:05.688Z",
+  "generatedAt": "2026-12-06T20:07:33.972Z",
   "count": 37,
   "sources": [
     {
@@ -49,8 +49,7 @@
       "name": "Human Rights Watch",
       "category": "Human Rights & IHL",
       "count": 0,
-      "status": "degraded",
-      "error": "HTTP 403"
+      "status": "filtered"
     },
     {
       "key": "mit",
