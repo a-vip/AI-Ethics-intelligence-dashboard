@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T07:12:20.587Z",
-  "count": 37,
+  "generatedAt": "2026-12-08T01:37:39.679Z",
+  "count": 35,
   "sources": [
     {
       "key": "arxiv",
@@ -27,15 +27,15 @@
       "key": "lieber",
       "name": "Lieber Institute (West Point)",
       "category": "Military & IHL Scholarship",
-      "count": 2,
+      "count": 1,
       "status": "live"
     },
     {
       "key": "justsec",
       "name": "Just Security",
       "category": "National Security & Law",
-      "count": 1,
-      "status": "live"
+      "count": 0,
+      "status": "filtered"
     },
     {
       "key": "nature",
@@ -68,6 +68,56 @@
   ],
   "items": [
     {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "date": "2026-12-07",
+      "ts": 1796668101,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state ..."
+    },
+    {
+      "title": "OpenAI's chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "date": "2026-12-07",
+      "ts": 1796642468,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on ..."
+    },
+    {
+      "title": "What makes a good research-oriented large language model?",
+      "url": "https://www.nature.com/articles/s42256-026-01354-1",
+      "date": "2026-12-07",
+      "ts": 1796601600,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+      "url": "https://www.nature.com/articles/s42256-026-01367-w",
+      "date": "2026-12-07",
+      "ts": 1796601600,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "Simple three-dimensional pose features support human and machine social scene understanding",
+      "url": "https://www.nature.com/articles/s42256-026-01347-0",
+      "date": "2026-12-07",
+      "ts": 1796601600,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
       "title": "Algorithmic Amnesia and the Architecture of Post-Strike Accountability",
       "url": "https://lieber.westpoint.edu/algorithmic-amnesia-architecture-post-strike-accountability/",
       "date": "2026-12-04",
@@ -96,16 +146,6 @@
       "key": "nature",
       "category": "Peer-Reviewed Science",
       "summary": ""
-    },
-    {
-      "title": "AI Needs an Accountability Architecture",
-      "url": "https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ai-needs-accountability-architecture",
-      "date": "2026-12-03",
-      "ts": 1796306729,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "AI is outpacing the institutions meant to govern it. Seven steps to build an accountability architecture for frontier AI, from national authorities to audits. The post AI Needs an Accountability Architecture ap..."
     },
     {
       "title": "Rethinking governance for AI at scale",
@@ -168,16 +208,6 @@
       "summary": "Russia blocked the agenda on day one, and on Saturday morning 128 states agreed to elaborate, not negotiate, an autonomous weapons instrument by 2028. What the CCW decided, what the final day revealed and what ..."
     },
     {
-      "title": "Interpretable attribution of decision-relevant uncertainty in AI",
-      "url": "https://www.nature.com/articles/s42256-026-01340-7",
-      "date": "2026-12-02",
-      "ts": 1796169600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
       "title": "Building the next cognitive network",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "date": "2026-12-01",
@@ -196,26 +226,6 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes ..."
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "date": "2026-12-01",
-      "ts": 1796126400,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the..."
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "date": "2026-12-01",
-      "ts": 1796120716,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes a..."
     },
     {
       "title": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
@@ -238,26 +248,6 @@
       "summary": "Generative AI is moving from assisting individuals to exercising delegated decision authority within organizations. This transition creates an opportunity to turn distributed knowledge into coordinated action a..."
     },
     {
-      "title": "Multi-large language model systems exhibit robust semantic collapse",
-      "url": "https://www.nature.com/articles/s42256-026-01345-2",
-      "date": "2026-12-01",
-      "ts": 1796083200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Generating proteins with complex functions",
-      "url": "https://www.nature.com/articles/s42256-026-01330-9",
-      "date": "2026-11-27",
-      "ts": 1795737600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
       "title": "Unstable Action Boundaries in Lethal Drone Agents",
       "url": "https://arxiv.org/abs/2611.34121v1",
       "date": "2026-11-25",
@@ -266,16 +256,6 @@
       "key": "arxiv",
       "category": "Academic / Preprints",
       "summary": "Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military se..."
-    },
-    {
-      "title": "Algorithmic Friction and the Illusion of Positive Control",
-      "url": "https://lieber.westpoint.edu/algorithmic-friction-illusion-positive-control/",
-      "date": "2026-11-23",
-      "ts": 1795459554,
-      "source": "Lieber Institute (West Point)",
-      "key": "lieber",
-      "category": "Military & IHL Scholarship",
-      "summary": "The post Algorithmic Friction and the Illusion of Positive Control appeared first on Lieber Institute West Point ."
     },
     {
       "title": "Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming",
