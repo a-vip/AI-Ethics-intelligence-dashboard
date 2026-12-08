@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:37:39.679Z",
+  "generatedAt": "2026-12-08T17:55:13.347Z",
   "count": 35,
   "sources": [
     {
@@ -67,6 +67,26 @@
     }
   ],
   "items": [
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "date": "2026-12-08",
+      "ts": 1796749200,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which crea..."
+    },
+    {
+      "title": "The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice",
+      "url": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/",
+      "date": "2026-12-08",
+      "ts": 1796717411,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "A comprehensive legal, scientific, and diplomatic analysis of the inaugural TPNW Review Conference (30 Nov – 4 Dec 2026, UN Headquarters), examining its nine consensus decisions, permanent Scientific Advisory G..."
+    },
     {
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -218,16 +238,6 @@
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadshee..."
     },
     {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "date": "2026-12-01",
-      "ts": 1796130000,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes ..."
-    },
-    {
       "title": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
       "url": "https://aviperera.com/us-midterms-2026-results-what-it-means/",
       "date": "2026-12-01",
@@ -349,16 +359,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "An OpenAI agent breached an Australian government portal in June and Canberra learned 84 days later. I trace the timeline, the legal gaps and what it means for international AI governance."
-    },
-    {
-      "title": "Unitree H1 and H2",
-      "url": "https://aviperera.com/unitree-h1-h2/",
-      "date": "2026-10-27",
-      "ts": 1793078788,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "A forensic analysis of Unitree’s H1 and H2 humanoid robots: specifications, PLA militarisation, UniPwn security flaws, FCC and Pentagon action, IHL and CCW talks."
     },
     {
       "title": "AI will not set its own limits in warfare. States must.",
