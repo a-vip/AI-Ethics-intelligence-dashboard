@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:29:58.231Z",
+  "generatedAt": "2026-12-09T20:18:11.673Z",
   "count": 35,
   "sources": [
     {
@@ -68,6 +68,46 @@
   ],
   "items": [
     {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "date": "2026-12-09",
+      "ts": 1796828045,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the foll..."
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "date": "2026-12-09",
+      "ts": 1796826133,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to s..."
+    },
+    {
+      "title": "Lessons in foundation models",
+      "url": "https://www.nature.com/articles/s42256-026-01358-x",
+      "date": "2026-12-09",
+      "ts": 1796774400,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "Six open questions in machine-learned interatomic potential foundation models",
+      "url": "https://www.nature.com/articles/s42256-026-01324-7",
+      "date": "2026-12-09",
+      "ts": 1796774400,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "date": "2026-12-08",
@@ -76,6 +116,16 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which crea..."
+    },
+    {
+      "title": "Agentic AI Red Teaming Framework in the Military Domain",
+      "url": "https://arxiv.org/abs/2612.13035v1",
+      "date": "2026-12-08",
+      "ts": 1796731544,
+      "source": "arXiv (LAWS & AI Safety)",
+      "key": "arxiv",
+      "category": "Academic / Preprints",
+      "summary": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are n..."
     },
     {
       "title": "The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice",
@@ -95,7 +145,7 @@
       "source": "MIT Technology Review (AI)",
       "key": "mit",
       "category": "Frontier Tech & Policy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state ..."
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Cryptography—which hides sensitive data like bank information and s..."
     },
     {
       "title": "OpenAI's chief scientist: “We must establish a stopping point”",
@@ -178,16 +228,6 @@
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thou..."
     },
     {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "date": "2026-12-03",
-      "ts": 1796306400,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service i..."
-    },
-    {
       "title": "Shahed Drone (Shahed 136 / Geran 2)",
       "url": "https://aviperera.com/shahed-136-geran-2/",
       "date": "2026-12-03",
@@ -198,26 +238,6 @@
       "summary": "A forensic report on the Shahed 136 and Geran 2: specifications, autonomy, international law, war crimes exposure and what it means for AI governance."
     },
     {
-      "title": "AI in materials science: universal charge densities for electronic structure calculations",
-      "url": "https://www.nature.com/articles/s42256-026-01365-y",
-      "date": "2026-12-03",
-      "ts": 1796256000,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "A new scaling law for biological foundation models",
-      "url": "https://www.nature.com/articles/s42256-026-01351-4",
-      "date": "2026-12-03",
-      "ts": 1796256000,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
       "title": "CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One",
       "url": "https://aviperera.com/ccw-review-conference-2026/",
       "date": "2026-12-02",
@@ -226,16 +246,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "Russia blocked the agenda on day one, and on Saturday morning 128 states agreed to elaborate, not negotiate, an autonomous weapons instrument by 2028. What the CCW decided, what the final day revealed and what ..."
-    },
-    {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "date": "2026-12-01",
-      "ts": 1796137200,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadshee..."
     },
     {
       "title": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
@@ -329,16 +339,6 @@
       "key": "arxiv",
       "category": "Academic / Preprints",
       "summary": "The literature on autonomous weapon systems (AWS) includes many proposed definitions for these (types of) systems, with core disagreements between scholars, governments, and international regulatory bodies. In ..."
-    },
-    {
-      "title": "The generative paradox: the Anti-Prompt paradigm for human capability",
-      "url": "https://arxiv.org/abs/2610.40151v1",
-      "date": "2026-10-29",
-      "ts": 1793284505,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "Generative AI in education is usually judged by the output of human-AI teams. That focus overlooks a second outcome: what people can still understand, challenge, repair, and adapt when assistance changes or dis..."
     },
     {
       "title": "Contemporary accomplices? Considering the potential liability of AI targeting system providers under the Rome Statute",
