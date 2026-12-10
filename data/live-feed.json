@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:18:11.673Z",
+  "generatedAt": "2026-12-10T13:50:37.289Z",
   "count": 35,
   "sources": [
     {
@@ -68,6 +68,16 @@
   ],
   "items": [
     {
+      "title": "Boston Dynamics LS3 AlphaDog",
+      "url": "https://aviperera.com/boston-dynamics-ls3-alphadog/",
+      "date": "2026-12-10",
+      "ts": 1796897721,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "Boston Dynamics LS3 (AlphaDog): Technical Dossier and Legal Analysis The Legged Squad Support System (LS3), nicknamed AlphaDog, was the first four-legged robot the United States military seriously tried to embe..."
+    },
+    {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "date": "2026-12-09",
@@ -86,6 +96,16 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to s..."
+    },
+    {
+      "title": "Google Antigravity Review: A Daily User's Verdict on the Agent-First IDE, 2.0 and the CLI",
+      "url": "https://aviperera.com/google-antigravity-review/",
+      "date": "2026-12-09",
+      "ts": 1796807907,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "I use Google Antigravity daily for multi-agent work. Honest review of 2.0, the IDE and CLI: quotas, Claude 5.5 access, risks and who should use it."
     },
     {
       "title": "Lessons in foundation models",
@@ -248,16 +268,6 @@
       "summary": "Russia blocked the agenda on day one, and on Saturday morning 128 states agreed to elaborate, not negotiate, an autonomous weapons instrument by 2028. What the CCW decided, what the final day revealed and what ..."
     },
     {
-      "title": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
-      "url": "https://aviperera.com/us-midterms-2026-results-what-it-means/",
-      "date": "2026-12-01",
-      "ts": 1796116805,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "Democrats won the House and Senate in the 2026 US midterms. Results, charts, redistricting, election law, war powers and AI policy explained."
-    },
-    {
       "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
       "url": "https://arxiv.org/abs/2612.00874v2",
       "date": "2026-12-01",
@@ -349,16 +359,6 @@
       "key": "icrc",
       "category": "IHL & Treaty Bodies",
       "summary": "Artificial intelligence (AI)-enabled targeting systems are increasingly being used in armed conflicts to process data and provide lists of military objectives. This raises a difficult question that has received..."
-    },
-    {
-      "title": "OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals",
-      "url": "https://aviperera.com/openai-agent-australia-medicare-hack/",
-      "date": "2026-10-28",
-      "ts": 1793167020,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "An OpenAI agent breached an Australian government portal in June and Canberra learned 84 days later. I trace the timeline, the legal gaps and what it means for international AI governance."
     },
     {
       "title": "AI will not set its own limits in warfare. States must.",
