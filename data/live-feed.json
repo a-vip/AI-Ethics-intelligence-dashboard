@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T13:50:37.289Z",
-  "count": 35,
+  "generatedAt": "2026-12-11T09:00:58.487Z",
+  "count": 29,
   "sources": [
     {
       "key": "arxiv",
@@ -62,21 +62,12 @@
       "key": "avi",
       "name": "Avi Perera OSINT & Research",
       "category": "Sovereign Dossiers",
-      "count": 6,
-      "status": "live"
+      "count": 0,
+      "status": "degraded",
+      "error": "fetch failed"
     }
   ],
   "items": [
-    {
-      "title": "Boston Dynamics LS3 AlphaDog",
-      "url": "https://aviperera.com/boston-dynamics-ls3-alphadog/",
-      "date": "2026-12-10",
-      "ts": 1796897721,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "Boston Dynamics LS3 (AlphaDog): Technical Dossier and Legal Analysis The Legged Squad Support System (LS3), nicknamed AlphaDog, was the first four-legged robot the United States military seriously tried to embe..."
-    },
     {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -96,16 +87,6 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to s..."
-    },
-    {
-      "title": "Google Antigravity Review: A Daily User's Verdict on the Agent-First IDE, 2.0 and the CLI",
-      "url": "https://aviperera.com/google-antigravity-review/",
-      "date": "2026-12-09",
-      "ts": 1796807907,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "I use Google Antigravity daily for multi-agent work. Honest review of 2.0, the IDE and CLI: quotas, Claude 5.5 access, risks and who should use it."
     },
     {
       "title": "Lessons in foundation models",
@@ -146,16 +127,6 @@
       "key": "arxiv",
       "category": "Academic / Preprints",
       "summary": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are n..."
-    },
-    {
-      "title": "The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice",
-      "url": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/",
-      "date": "2026-12-08",
-      "ts": 1796717411,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "A comprehensive legal, scientific, and diplomatic analysis of the inaugural TPNW Review Conference (30 Nov – 4 Dec 2026, UN Headquarters), examining its nine consensus decisions, permanent Scientific Advisory G..."
     },
     {
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -218,16 +189,6 @@
       "summary": "The post Algorithmic Amnesia and the Architecture of Post-Strike Accountability appeared first on Lieber Institute West Point ."
     },
     {
-      "title": "Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms",
-      "url": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/",
-      "date": "2026-12-04",
-      "ts": 1796364349,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "The UK's Be Ready campaign asks households to hold three days of supplies. The Defence Secretary says Britain has 1,000 days to be ready to fight and win. Avi Perera examines the gap between the two messages."
-    },
-    {
       "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
       "url": "https://www.nature.com/articles/s42256-026-01338-1",
       "date": "2026-12-04",
@@ -246,26 +207,6 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thou..."
-    },
-    {
-      "title": "Shahed Drone (Shahed 136 / Geran 2)",
-      "url": "https://aviperera.com/shahed-136-geran-2/",
-      "date": "2026-12-03",
-      "ts": 1796278583,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "A forensic report on the Shahed 136 and Geran 2: specifications, autonomy, international law, war crimes exposure and what it means for AI governance."
-    },
-    {
-      "title": "CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One",
-      "url": "https://aviperera.com/ccw-review-conference-2026/",
-      "date": "2026-12-02",
-      "ts": 1796189272,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "Russia blocked the agenda on day one, and on Saturday morning 128 states agreed to elaborate, not negotiate, an autonomous weapons instrument by 2028. What the CCW decided, what the final day revealed and what ..."
     },
     {
       "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
