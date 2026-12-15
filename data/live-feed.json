@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:31:42.048Z",
+  "generatedAt": "2026-12-15T09:49:12.552Z",
   "count": 36,
   "sources": [
     {
@@ -68,6 +68,76 @@
   ],
   "items": [
     {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "date": "2026-12-15",
+      "ts": 1797323063,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neith..."
+    },
+    {
+      "title": "IDF Where's Daddy?",
+      "url": "https://aviperera.com/wheres-daddy/",
+      "date": "2026-12-15",
+      "ts": 1797313860,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "A forensic OSINT and international law dossier examining Israel's Where's Daddy?, an automated geospatial tracking and strike timing system deployed alongside Lavender in Gaza. Details nocturnal residential tar..."
+    },
+    {
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "date": "2026-12-14",
+      "ts": 1797271669,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, ..."
+    },
+    {
+      "title": "Beyond Chips: What U.S.-Taiwan Export-Control Alignment Should Mean for AI Compute",
+      "url": "https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=washington-taiwan-export-control-ai-chips",
+      "date": "2026-12-14",
+      "ts": 1797257079,
+      "source": "Just Security",
+      "key": "justsec",
+      "category": "National Security & Law",
+      "summary": "Washington could propose four steps to Taiwan that serve both governments’ interest in protecting advanced servers from unauthorized users. The post Beyond Chips: What U.S.-Taiwan Export-Control Alignment Shoul..."
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "date": "2026-12-14",
+      "ts": 1797242400,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster ..."
+    },
+    {
+      "title": "User-aligned optimization of a compact particle accelerator",
+      "url": "https://www.nature.com/articles/s42256-026-01341-6",
+      "date": "2026-12-14",
+      "ts": 1797206400,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "Efficient task generalization and human-like face perception in models that learn to discriminate face geometry",
+      "url": "https://www.nature.com/articles/s42256-026-01363-0",
+      "date": "2026-12-14",
+      "ts": 1797206400,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
       "title": "Why dim software factories are the way forward",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "date": "2026-12-11",
@@ -86,16 +156,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "A forensic OSINT and international law dossier examining Israel's Gospel (Habsora), Unit 8200's artificial intelligence target generation engine deployed in Gaza. Covers the automated kill chain, collapse of Me..."
-    },
-    {
-      "title": "Early Edition: December 11, 2026",
-      "url": "https://www.justsecurity.org/178219/early-edition-december-11-2026/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=early-edition-december-11-2026",
-      "date": "2026-12-11",
-      "ts": 1796995229,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: AI DEVELOPMENTS A foreign adversary recently hacked U..."
     },
     {
       "title": "Boston Dynamics LS3 AlphaDog",
@@ -158,16 +218,6 @@
       "summary": ""
     },
     {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "date": "2026-12-08",
-      "ts": 1796749200,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which crea..."
-    },
-    {
       "title": "Agentic AI Red Teaming Framework in the Military Domain",
       "url": "https://arxiv.org/abs/2612.13035v1",
       "date": "2026-12-08",
@@ -188,26 +238,6 @@
       "summary": "A comprehensive legal, scientific, and diplomatic analysis of the inaugural TPNW Review Conference (30 Nov – 4 Dec 2026, UN Headquarters), examining its nine consensus decisions, permanent Scientific Advisory G..."
     },
     {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "date": "2026-12-07",
-      "ts": 1796668101,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Cryptography—which hides sensitive data like bank information and s..."
-    },
-    {
-      "title": "OpenAI's chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "date": "2026-12-07",
-      "ts": 1796642468,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on ..."
-    },
-    {
       "title": "What makes a good research-oriented large language model?",
       "url": "https://www.nature.com/articles/s42256-026-01354-1",
       "date": "2026-12-07",
@@ -220,16 +250,6 @@
     {
       "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
       "url": "https://www.nature.com/articles/s42256-026-01367-w",
-      "date": "2026-12-07",
-      "ts": 1796601600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Simple three-dimensional pose features support human and machine social scene understanding",
-      "url": "https://www.nature.com/articles/s42256-026-01347-0",
       "date": "2026-12-07",
       "ts": 1796601600,
       "source": "Nature Machine Intelligence",
@@ -256,26 +276,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "The UK's Be Ready campaign asks households to hold three days of supplies. The Defence Secretary says Britain has 1,000 days to be ready to fight and win. Avi Perera examines the gap between the two messages."
-    },
-    {
-      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
-      "url": "https://www.nature.com/articles/s42256-026-01338-1",
-      "date": "2026-12-04",
-      "ts": 1796342400,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Shahed Drone (Shahed 136 / Geran 2)",
-      "url": "https://aviperera.com/shahed-136-geran-2/",
-      "date": "2026-12-03",
-      "ts": 1796278583,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "A forensic report on the Shahed 136 and Geran 2: specifications, autonomy, international law, war crimes exposure and what it means for AI governance."
     },
     {
       "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
