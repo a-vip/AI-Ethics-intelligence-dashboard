@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:49:12.552Z",
+  "generatedAt": "2026-12-16T05:44:41.228Z",
   "count": 36,
   "sources": [
     {
@@ -68,6 +68,26 @@
   ],
   "items": [
     {
+      "title": "What’s in a Word? The Chiaroscuro Approach to AI and Human Rights",
+      "url": "https://www.justsecurity.org/178936/chiaroscuro-ai-human-rights/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=chiaroscuro-ai-human-rights",
+      "date": "2026-12-15",
+      "ts": 1797362464,
+      "source": "Just Security",
+      "key": "justsec",
+      "category": "National Security & Law",
+      "summary": "Advocates must continue pressing for governments, companies, and others to include human rights standards in discussions of AI. The post What’s in a Word? The Chiaroscuro Approach to AI and Human Rights appeare..."
+    },
+    {
+      "title": "Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy",
+      "url": "https://arxiv.org/abs/2612.24138v1",
+      "date": "2026-12-15",
+      "ts": 1797329052,
+      "source": "arXiv (LAWS & AI Safety)",
+      "key": "arxiv",
+      "category": "Academic / Preprints",
+      "summary": "AI safety evaluations and child-safety regulations generally assess individual AI systems or providers. Yet harm could accumulate across a child's interactions with multiple AI systems without being apparent in..."
+    },
+    {
       "title": "AI taught robots to think. Now they need to learn to move.",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "date": "2026-12-15",
@@ -88,7 +108,7 @@
       "summary": "A forensic OSINT and international law dossier examining Israel's Where's Daddy?, an automated geospatial tracking and strike timing system deployed alongside Lavender in Gaza. Details nocturnal residential tar..."
     },
     {
-      "title": "The AI clone economy",
+      "title": "We might be easier to clone than we think",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "date": "2026-12-14",
       "ts": 1797271669,
@@ -96,16 +116,6 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, ..."
-    },
-    {
-      "title": "Beyond Chips: What U.S.-Taiwan Export-Control Alignment Should Mean for AI Compute",
-      "url": "https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=washington-taiwan-export-control-ai-chips",
-      "date": "2026-12-14",
-      "ts": 1797257079,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "Washington could propose four steps to Taiwan that serve both governments’ interest in protecting advanced servers from unauthorized users. The post Beyond Chips: What U.S.-Taiwan Export-Control Alignment Shoul..."
     },
     {
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -349,16 +359,6 @@
       "category": "Frontier Cyber Risk",
       "sev": "CRITICAL",
       "summary": "First frontier generation autonomously chaining zero-day exploits; general weights withheld and restricted to vetted cyber defenders."
-    },
-    {
-      "title": "Defining Autonomous Weapon Systems: A schematic framework for refined purpose-driven definitions",
-      "url": "https://arxiv.org/abs/2611.02916v1",
-      "date": "2026-11-02",
-      "ts": 1793616516,
-      "source": "arXiv (LAWS & AI Safety)",
-      "key": "arxiv",
-      "category": "Academic / Preprints",
-      "summary": "The literature on autonomous weapon systems (AWS) includes many proposed definitions for these (types of) systems, with core disagreements between scholars, governments, and international regulatory bodies. In ..."
     },
     {
       "title": "Contemporary accomplices? Considering the potential liability of AI targeting system providers under the Rome Statute",
