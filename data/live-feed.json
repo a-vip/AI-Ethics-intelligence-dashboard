@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T04:48:35.755Z",
-  "count": 37,
+  "generatedAt": "2026-12-21T14:39:45.047Z",
+  "count": 36,
   "sources": [
     {
       "key": "arxiv",
@@ -34,7 +34,7 @@
       "key": "justsec",
       "name": "Just Security",
       "category": "National Security & Law",
-      "count": 2,
+      "count": 1,
       "status": "live"
     },
     {
@@ -68,24 +68,44 @@
   ],
   "items": [
     {
-      "title": "The ITAR Needs a Capability Test, Not an “Autonomy” Test",
-      "url": "https://www.justsecurity.org/166640/itar-capability-test-autonomous-technology/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=itar-capability-test-autonomous-technology",
-      "date": "2026-12-17",
-      "ts": 1797516846,
+      "title": "Just Security's Artificial Intelligence Archive",
+      "url": "https://www.justsecurity.org/99958/just-securitys-artificial-intelligence-archive/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=just-securitys-artificial-intelligence-archive",
+      "date": "2026-12-21",
+      "ts": 1797854445,
       "source": "Just Security",
       "key": "justsec",
       "category": "National Security & Law",
-      "summary": "The State Department should revise its autonomy software guidelines to protect military assets and avoid getting outpaced by AI. The post The ITAR Needs a Capability Test, Not an “Autonomy” Test appeared first ..."
+      "summary": "Just Security's collection of 100+ articles analyzing the implications of AI for society, democracy, human rights, and warfare. The post Just Security's Artificial Intelligence Archive appeared first on Just Se..."
     },
     {
-      "title": "The Trust Deficit: How U.S Foreign Policy is Reshaping Global AI Procurement",
-      "url": "https://www.justsecurity.org/177981/foreign-policy-global-ai-procurement/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=foreign-policy-global-ai-procurement",
-      "date": "2026-12-17",
-      "ts": 1797516263,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "The incoming Congress has an opportunity to shape the global market share and influence of American AI companies in the coming years. The post The Trust Deficit: How U.S Foreign Policy is Reshaping Global AI Pr..."
+      "title": "Learning parallel decoding for real-time quantum error correction",
+      "url": "https://www.nature.com/articles/s42256-026-01337-2",
+      "date": "2026-12-21",
+      "ts": 1797811200,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "A forward look on AI foundation models in computational fluid dynamics",
+      "url": "https://www.nature.com/articles/s42256-026-01342-5",
+      "date": "2026-12-21",
+      "ts": 1797811200,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
+      "url": "https://www.nature.com/articles/s42256-026-01361-2",
+      "date": "2026-12-21",
+      "ts": 1797811200,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -160,36 +180,6 @@
     {
       "title": "AeroACE achieves UAV control with temporal force-gated encoding and an expert dictionary network",
       "url": "https://www.nature.com/articles/s42256-026-01348-z",
-      "date": "2026-12-16",
-      "ts": 1797379200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Cumulative agentic skill creation through autonomous development and evolution",
-      "url": "https://www.nature.com/articles/s42256-026-01350-5",
-      "date": "2026-12-16",
-      "ts": 1797379200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
-      "url": "https://www.nature.com/articles/s42256-026-01344-3",
-      "date": "2026-12-16",
-      "ts": 1797379200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Soft yet effective robots via holistic co-design",
-      "url": "https://www.nature.com/articles/s42256-026-01357-y",
       "date": "2026-12-16",
       "ts": 1797379200,
       "source": "Nature Machine Intelligence",
