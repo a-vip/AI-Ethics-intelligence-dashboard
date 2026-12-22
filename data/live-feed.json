@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:13:53.236Z",
+  "generatedAt": "2026-12-22T13:43:30.782Z",
   "count": 34,
   "sources": [
     {
@@ -67,6 +67,46 @@
     }
   ],
   "items": [
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "date": "2026-12-22",
+      "ts": 1797933600,
+      "source": "MIT Technology Review (AI)",
+      "key": "mit",
+      "category": "Frontier Tech & Policy",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific..."
+    },
+    {
+      "title": "Physics-inspired neural networks enable efficient graph colouring",
+      "url": "https://www.nature.com/articles/s42256-026-01360-3",
+      "date": "2026-12-22",
+      "ts": 1797897600,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation",
+      "url": "https://www.nature.com/articles/s42256-026-01366-x",
+      "date": "2026-12-22",
+      "ts": 1797897600,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
+    {
+      "title": "Unlocking diverse molecular binding modes using latent feature sampling",
+      "url": "https://www.nature.com/articles/s42256-026-01352-3",
+      "date": "2026-12-22",
+      "ts": 1797897600,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
     {
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -148,36 +188,6 @@
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside..."
     },
     {
-      "title": "A thank you to our referees",
-      "url": "https://www.nature.com/articles/s42256-026-01371-0",
-      "date": "2026-12-16",
-      "ts": 1797379200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
-      "url": "https://www.nature.com/articles/s42256-026-01355-0",
-      "date": "2026-12-16",
-      "ts": 1797379200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "AeroACE achieves UAV control with temporal force-gated encoding and an expert dictionary network",
-      "url": "https://www.nature.com/articles/s42256-026-01348-z",
-      "date": "2026-12-16",
-      "ts": 1797379200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
       "title": "Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy",
       "url": "https://arxiv.org/abs/2612.24138v1",
       "date": "2026-12-15",
@@ -186,16 +196,6 @@
       "key": "arxiv",
       "category": "Academic / Preprints",
       "summary": "AI safety evaluations and child-safety regulations generally assess individual AI systems or providers. Yet harm could accumulate across a child's interactions with multiple AI systems without being apparent in..."
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "date": "2026-12-15",
-      "ts": 1797323063,
-      "source": "MIT Technology Review (AI)",
-      "key": "mit",
-      "category": "Frontier Tech & Policy",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neith..."
     },
     {
       "title": "IDF Where's Daddy?",
