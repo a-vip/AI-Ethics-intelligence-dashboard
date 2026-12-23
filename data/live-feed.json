@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:27:02.693Z",
+  "generatedAt": "2026-12-23T13:24:29.607Z",
   "count": 35,
   "sources": [
     {
@@ -67,6 +67,16 @@
     }
   ],
   "items": [
+    {
+      "title": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+      "url": "https://www.nature.com/articles/s42256-026-01346-1",
+      "date": "2026-12-23",
+      "ts": 1797984000,
+      "source": "Nature Machine Intelligence",
+      "key": "nature",
+      "category": "Peer-Reviewed Science",
+      "summary": ""
+    },
     {
       "title": "Congress Should Define and Limit the Government’s Power to Block Dangerous AI Models",
       "url": "https://www.justsecurity.org/180261/congress-limit-government-power-dangerous-ai-models/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=congress-limit-government-power-dangerous-ai-models",
@@ -140,16 +150,6 @@
     {
       "title": "A forward look on AI foundation models in computational fluid dynamics",
       "url": "https://www.nature.com/articles/s42256-026-01342-5",
-      "date": "2026-12-21",
-      "ts": 1797811200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
-      "url": "https://www.nature.com/articles/s42256-026-01361-2",
       "date": "2026-12-21",
       "ts": 1797811200,
       "source": "Nature Machine Intelligence",
