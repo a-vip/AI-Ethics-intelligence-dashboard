@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T13:31:20.813Z",
-  "count": 35,
+  "generatedAt": "2026-12-24T22:36:46.403Z",
+  "count": 29,
   "sources": [
     {
       "key": "arxiv",
@@ -41,8 +41,9 @@
       "key": "nature",
       "name": "Nature Machine Intelligence",
       "category": "Peer-Reviewed Science",
-      "count": 6,
-      "status": "live"
+      "count": 0,
+      "status": "degraded",
+      "error": "HTTP 503"
     },
     {
       "key": "hrw",
@@ -98,16 +99,6 @@
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew hi..."
     },
     {
-      "title": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
-      "url": "https://www.nature.com/articles/s42256-026-01346-1",
-      "date": "2026-12-23",
-      "ts": 1797984000,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
       "title": "Congress Should Define and Limit the Government’s Power to Block Dangerous AI Models",
       "url": "https://www.justsecurity.org/180261/congress-limit-government-power-dangerous-ai-models/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=congress-limit-government-power-dangerous-ai-models",
       "date": "2026-12-22",
@@ -128,36 +119,6 @@
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific..."
     },
     {
-      "title": "Physics-inspired neural networks enable efficient graph colouring",
-      "url": "https://www.nature.com/articles/s42256-026-01360-3",
-      "date": "2026-12-22",
-      "ts": 1797897600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation",
-      "url": "https://www.nature.com/articles/s42256-026-01366-x",
-      "date": "2026-12-22",
-      "ts": 1797897600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "Unlocking diverse molecular binding modes using latent feature sampling",
-      "url": "https://www.nature.com/articles/s42256-026-01352-3",
-      "date": "2026-12-22",
-      "ts": 1797897600,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "date": "2026-12-21",
@@ -166,26 +127,6 @@
       "key": "mit",
       "category": "Frontier Tech & Policy",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectu..."
-    },
-    {
-      "title": "Learning parallel decoding for real-time quantum error correction",
-      "url": "https://www.nature.com/articles/s42256-026-01337-2",
-      "date": "2026-12-21",
-      "ts": 1797811200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
-    },
-    {
-      "title": "A forward look on AI foundation models in computational fluid dynamics",
-      "url": "https://www.nature.com/articles/s42256-026-01342-5",
-      "date": "2026-12-21",
-      "ts": 1797811200,
-      "source": "Nature Machine Intelligence",
-      "key": "nature",
-      "category": "Peer-Reviewed Science",
-      "summary": ""
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
