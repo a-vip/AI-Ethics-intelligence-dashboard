@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:41:10.981Z",
+  "generatedAt": "2026-12-26T21:33:31.495Z",
   "count": 29,
   "sources": [
     {
@@ -68,6 +68,16 @@
     }
   ],
   "items": [
+    {
+      "title": "Google Suddenly Cancelled My 5 TB AI Pro Plan (and Refunded It): What’s Happening and How to Protect Your Files",
+      "url": "https://aviperera.com/google-suddenly-cancelled-my-5-tb-ai-pro-plan-and-refunded-it-whats-happening-and-how-to-protect-your-files/",
+      "date": "2026-12-26",
+      "ts": 1798312042,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "On December 26, 2026, my Google AI Pro (5 TB) plan was refunded out of nowhere, cutting Pro access across Gemini and Antigravity and putting Drive and Gmail on a quota clock. Here is how to document the hit, pr..."
+    },
     {
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -207,16 +217,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "A comprehensive legal, scientific, and diplomatic analysis of the inaugural TPNW Review Conference (30 Nov – 4 Dec 2026, UN Headquarters), examining its nine consensus decisions, permanent Scientific Advisory G..."
-    },
-    {
-      "title": "Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms",
-      "url": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/",
-      "date": "2026-12-04",
-      "ts": 1796364349,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "The UK's Be Ready campaign asks households to hold three days of supplies. The Defence Secretary says Britain has 1,000 days to be ready to fight and win. Avi Perera examines the gap between the two messages."
     },
     {
       "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
