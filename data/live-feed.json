@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T13:53:19.877Z",
-  "count": 35,
+  "generatedAt": "2026-12-30T23:25:26.218Z",
+  "count": 34,
   "sources": [
     {
       "key": "arxiv",
@@ -34,8 +34,8 @@
       "key": "justsec",
       "name": "Just Security",
       "category": "National Security & Law",
-      "count": 1,
-      "status": "live"
+      "count": 0,
+      "status": "filtered"
     },
     {
       "key": "nature",
@@ -116,16 +116,6 @@
       "key": "nature",
       "category": "Peer-Reviewed Science",
       "summary": ""
-    },
-    {
-      "title": "Congress Should Define and Limit the Government’s Power to Block Dangerous AI Models",
-      "url": "https://www.justsecurity.org/180261/congress-limit-government-power-dangerous-ai-models/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=congress-limit-government-power-dangerous-ai-models",
-      "date": "2026-12-22",
-      "ts": 1797949798,
-      "source": "Just Security",
-      "key": "justsec",
-      "category": "National Security & Law",
-      "summary": "Congress should use emergency authority to enact narrow AI regulation while working toward agreement on a more comprehensive framework. The post Congress Should Define and Limit the Government’s Power to Block ..."
     },
     {
       "title": "AI in science: 5 existential questions, answered",
