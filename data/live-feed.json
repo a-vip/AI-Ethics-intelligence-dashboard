@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:07:02.370Z",
+  "generatedAt": "2026-12-31T23:17:30.892Z",
   "count": 28,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "category": "Academic / Preprints",
       "count": 0,
       "status": "degraded",
-      "error": "This operation was aborted"
+      "error": "HTTP 406"
     },
     {
       "key": "un",
