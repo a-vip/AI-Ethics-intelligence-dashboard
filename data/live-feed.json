@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:24:45.544Z",
+  "generatedAt": "2027-01-02T05:29:53.086Z",
   "count": 28,
   "sources": [
     {
@@ -68,6 +68,16 @@
     }
   ],
   "items": [
+    {
+      "title": "The US Attack on Cuba Is Illegal, and Washington Has Proved Nothing",
+      "url": "https://aviperera.com/us-strikes-cuba-illegal/",
+      "date": "2027-01-02",
+      "ts": 1798861300,
+      "source": "Avi Perera OSINT & Research",
+      "key": "avi",
+      "category": "Sovereign Dossiers",
+      "summary": "Washington bombed Havana without UN authority or proof of an imminent threat. I set out why the US strikes on Cuba break international law."
+    },
     {
       "title": "Sampling global atmospheric states at the kilometre scale with denoising diffusion",
       "url": "https://www.nature.com/articles/s42256-026-01343-4",
@@ -237,16 +247,6 @@
       "key": "avi",
       "category": "Sovereign Dossiers",
       "summary": "I use Google Antigravity daily for multi-agent work. Honest review of 2.0, the IDE and CLI: quotas, Claude 5.5 access, risks and who should use it."
-    },
-    {
-      "title": "The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice",
-      "url": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/",
-      "date": "2026-12-08",
-      "ts": 1796717411,
-      "source": "Avi Perera OSINT & Research",
-      "key": "avi",
-      "category": "Sovereign Dossiers",
-      "summary": "A comprehensive legal, scientific, and diplomatic analysis of the inaugural TPNW Review Conference (30 Nov – 4 Dec 2026, UN Headquarters), examining its nine consensus decisions, permanent Scientific Advisory G..."
     },
     {
       "title": "UN CCW 7th Review Conference Opens in Geneva (Nov 16–20, 2026) — 128 Parties Debate Two-Tier LAWS Mandate",
